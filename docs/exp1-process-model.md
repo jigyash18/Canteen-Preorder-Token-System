@@ -6,7 +6,7 @@
 | Item | Details |
 |---|---|
 | Project title | Canteen Pre-order and Token System |
-| Submitted by | Vysyaraju Jigyash Kumar Raju |
+| Submitted by | Vysyaraju Jigyash |
 | Registration number | 24BCE0840 |
 | Course code | BCSE301P |
 | Faculty | Prof. Anil Kumar K |
@@ -109,11 +109,7 @@ I selected Scrum with a score of 4.15 out of 5. First, some requirements may cha
 8. Prepared the report, spreadsheet and initial product backlog, and stored the text files in the GitHub repository.
 
 ## 13. Outputs and Evidence
-The following actual screenshots must be inserted after capturing them from Excel and GitHub:
-- **Figure 1:** Project characteristics sheet showing the six factors, ratings and reasons.
-- **Figure 2:** Weighted decision matrix showing criteria, weights, model scores and calculated final scores.
-- **Figure 3:** GitHub Projects board showing the project backlog with at least 10 user stories.
-- **Figure 4:** GitHub repository showing the Experiment 1 files and final tag.
+[Excel and GitHub evidence](../screenshots/exp1/) includes the characteristics, matrix, comparison chart, Projects board and earlier repository view. A current tag capture is pending.
 
 ## 14. Consistency Check
 This is Experiment 1, so there are no earlier experiment diagrams to compare with. The project name, actors, features and selected process model are kept consistent across the report, decision matrix and initial backlog. The project is treated as an individual student project throughout.

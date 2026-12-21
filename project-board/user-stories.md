@@ -1,6 +1,6 @@
 # Initial Product Backlog – Canteen Pre-order and Token System
 
-**Student:** Vysyaraju Jigyash Kumar Raju  
+**Student:** Vysyaraju Jigyash  
 **Registration Number:** 24BCE0840
 
 | ID | Feature | User story |
